@@ -1,4 +1,4 @@
-##KobraKutz
+KobraKutz
 Description
 
 KobraKutz is a booking web app that helps independent hair braiders and barbers schedule clients without the back-and-forth of Instagram DMs and texts.
