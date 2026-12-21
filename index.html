@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KobraKutz | Book an Appointment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">KobraKutz</a>
+    <nav>
+      <ul>
+        <li><a href="index.html" aria-current="page">Book</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Book your braids or cut without the DM back-and-forth.</h1>
+      <p>Pick a service and you'll only see times long enough to finish it.</p>
+      <a class="button" href="#step-service">Book an appointment</a>
+    </section>
+
+    <section id="step-service" class="step">
+      <h2><span class="step-num">1</span> Choose a service</h2>
+      <div id="services" class="card-grid">
+        <p class="muted">Loading services...</p>
+      </div>
+    </section>
+
+    <section class="step">
+      <h2><span class="step-num">2</span> Pick a day</h2>
+      <label for="date">Start of week</label>
+      <input type="date" id="date">
+      <div id="week" class="week-strip" aria-live="polite"></div>
+      <p class="legend">
+        <span class="swatch swatch-holiday"></span> Holiday (closed)
+        <span class="swatch swatch-closed"></span> Not a working day
+      </p>
+    </section>
+
+    <section class="step">
+      <h2><span class="step-num">3</span> Pick a time</h2>
+      <div id="slots" class="slot-grid" aria-live="polite">
+        <p class="muted">Choose a service and a day to see open times.</p>
+      </div>
+    </section>
+
+    <section id="step-confirm" class="step" hidden>
+      <h2><span class="step-num">4</span> Confirm</h2>
+      <p id="summary" class="summary"></p>
+      <form id="bookingForm">
+        <label for="clientName">Your name</label>
+        <input type="text" id="clientName" required>
+        <label for="clientPhone">Phone (optional)</label>
+        <input type="tel" id="clientPhone">
+        <button type="submit" class="button">Confirm booking</button>
+      </form>
+      <p id="bookingMessage" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>INST377 group project · Holidays from Nager.Date · Weather from Open-Meteo</p>
+  </footer>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KobraKutz | Help</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">KobraKutz</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Book</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="help.html" aria-current="page">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="narrow">
+    <h1>How to use the scheduler</h1>
+
+    <div class="two-col">
+      <section class="panel">
+        <h2>For clients</h2>
+        <ol>
+          <li><strong>Choose a service.</strong> Each card shows how long it takes, the price, and the deposit.</li>
+          <li><strong>Pick a day.</strong> Orange days are holidays and gray days are closed. Each day shows the rain chance.</li>
+          <li><strong>Pick a time.</strong> You'll only see start times with enough room to finish your service.</li>
+          <li><strong>Confirm.</strong> Enter your name and book. Bring your deposit to hold the spot.</li>
+        </ol>
+      </section>
+      <section class="panel">
+        <h2>For the stylist</h2>
+        <ol>
+          <li><strong>Set your hours</strong> in the Supabase <code>availability</code> table, one row per working day.</li>
+          <li><strong>Add services</strong> in the <code>services</code> table with a length in minutes, price, and deposit.</li>
+          <li><strong>Holidays load automatically</strong> and are closed for booking.</li>
+          <li><strong>Check the dashboard</strong> for upcoming appointments, booked hours, unpaid deposits, and busy weeks ahead.</li>
+        </ol>
+      </section>
+    </div>
+
+    <h2>Services you can book right now</h2>
+    <ul id="serviceList" class="list"><li class="muted">Loading...</li></ul>
+
+    <h2>Common questions</h2>
+    <details open>
+      <summary>Why don't I see any open times?</summary>
+      <p>Your service may be longer than any open gap that day. Try another day or a shorter service.</p>
+    </details>
+    <details>
+      <summary>Why is a day crossed out?</summary>
+      <p>It's a public holiday or a day the stylist doesn't work.</p>
+    </details>
+  </main>
+
+  <footer class="site-footer">
+    <p>INST377 group project · Holidays from Nager.Date · Weather from Open-Meteo</p>
+  </footer>
+  <script src="js/common.js"></script>
+  <script src="js/help.js"></script>
+</body>
+</html>

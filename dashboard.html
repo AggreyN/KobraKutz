@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KobraKutz | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">KobraKutz</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Book</a></li>
+        <li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Stylist dashboard</h1>
+
+    <div class="stat-row">
+      <div class="stat"><span id="statUpcoming">–</span> upcoming appointments</div>
+      <div class="stat"><span id="statHours">–</span> hours booked this week</div>
+      <div class="stat"><span id="statUnpaid">–</span> deposits unpaid</div>
+    </div>
+
+    <section class="panel">
+      <h2>Calendar</h2>
+      <div id="calendar"></div>
+    </section>
+
+    <div class="two-col">
+      <section class="panel">
+        <h2>Bookings per weekday</h2>
+        <p class="muted">Last 4 weeks plus everything booked ahead</p>
+        <canvas id="weekdayChart" height="220"></canvas>
+      </section>
+      <section class="panel">
+        <h2>This week: booked vs. open hours</h2>
+        <canvas id="hoursChart" height="220"></canvas>
+      </section>
+    </div>
+
+    <div class="two-col">
+      <section class="panel">
+        <h2>Upcoming appointments</h2>
+        <ul id="upcoming" class="list"><li class="muted">Loading...</li></ul>
+      </section>
+      <section class="panel">
+        <h2>Busy season ahead</h2>
+        <p class="muted">Holidays and long weekends in the next 90 days. Expect a rush the week before.</p>
+        <ul id="busy" class="list"><li class="muted">Loading...</li></ul>
+        <h2>Weather this week</h2>
+        <ul id="weather" class="weather-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>INST377 group project · Holidays from Nager.Date · Weather from Open-Meteo</p>
+  </footer>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
