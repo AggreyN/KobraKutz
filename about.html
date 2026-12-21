@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KobraKutz | About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">KobraKutz</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Book</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="narrow">
+    <h1>A scheduler built for appointments that take all day</h1>
+    <p>Independent braiders and barbers often book through Instagram DMs and texts. Styles range from a 45-minute fade to 7-hour knotless braids, so one bad booking can wreck a whole day. This app matches each service to time slots that are actually long enough, and gives the stylist a clear view of the week.</p>
+
+    <p id="nextHoliday" class="callout">Checking the next holiday...</p>
+
+    <h2>The problem</h2>
+    <ul>
+      <li><strong>Double bookings:</strong> long styles run into the next client.</li>
+      <li><strong>Dead gaps:</strong> short gaps between clients can't fit any service.</li>
+      <li><strong>Lost deposits:</strong> nobody tracks who has paid.</li>
+      <li><strong>Surprise rushes:</strong> demand spikes before holidays and back-to-school.</li>
+    </ul>
+
+    <h2>Who it's for</h2>
+    <ul>
+      <li><strong>Stylists</strong> who need accurate time blocks and a heads-up on busy days.</li>
+      <li><strong>Clients</strong> who want real availability without waiting on DMs.</li>
+      <li><strong>Suite partners and assistants</strong> sharing a schedule as the business grows.</li>
+    </ul>
+
+    <h2>Where the data comes from</h2>
+    <ul>
+      <li><strong>Nager.Date API:</strong> US public holidays and long weekends.</li>
+      <li><strong>Open-Meteo API:</strong> daily rain chance and temperature.</li>
+      <li><strong>Supabase:</strong> services, bookings, and working hours.</li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <p>INST377 group project · Holidays from Nager.Date · Weather from Open-Meteo</p>
+  </footer>
+  <script src="js/common.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>
