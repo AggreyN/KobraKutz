@@ -43,7 +43,7 @@ async function createBooking(req, res) {
     if (!slots.includes(start_time)) {
       return res.status(409).json({ error: "That time was just taken. Please pick another slot." });
     }
-
+    // Saves the booking 
     const { data, error } = await supabase
       .from("bookings")
       .insert({
