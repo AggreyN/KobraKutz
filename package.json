@@ -1,0 +1,14 @@
+{
+  "name": "kobrakutz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "INST377 group project: booking app for independent braiders and barbers",
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "node lib/time.test.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
